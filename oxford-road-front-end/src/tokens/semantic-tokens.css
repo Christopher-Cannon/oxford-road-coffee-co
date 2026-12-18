@@ -6,7 +6,10 @@
     --color-background: var(--color-gray-50);
     --color-background-muted: var(--color-gray-100);
     --color-background-inverse: var(--color-black);
-    --color-surface: var(--color-green-light);
+    --color-surface: var(--color-emerald-100);
+    --color-surface-border: var(--color-emerald-200);
+    --color-surface-muted: var(--color-emerald-300);
+    --color-surface-muted-border: var(--color-emerald-400);
     --color-overlay: rgb(from var(--color-gray-900) r g b / var(--opacity-50));
 
     /* Brand and interactive colours */

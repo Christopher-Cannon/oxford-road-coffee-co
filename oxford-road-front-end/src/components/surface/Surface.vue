@@ -14,21 +14,24 @@ const props = defineProps({
 </script>
 
 <template>
-    <div class="surface" :class="props.sunken ? `sunken` : ``">
+    <div
+        class="surface"
+        :class="props.sunken ? `sunken` : ``"
+    >
         <slot />
     </div>
 </template>
 
 <style scoped>
 .surface {
-    background-color: var(--color-surface);
-    border: var(--width-thin) solid var(--color-surface-border);
-    border-radius: var(--radius-xl);
+    background-color: var(--color-surface-muted);
+    border: var(--width-thin) solid var(--color-surface-muted-border);
+    border-radius: var(--radius-md);
     padding: 1rem;
 }
 
 .sunken {
-    background-color: var(--color-surface-sunken);
-    border: var(--width-thin) solid var(--color-surface-sunken-border);
+    background-color: var(--color-surface);
+    border: var(--width-thin) solid var(--color-surface-border);
 }
 </style>
