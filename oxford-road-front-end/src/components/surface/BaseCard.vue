@@ -24,7 +24,7 @@ const props = defineProps({
 
 <style scoped>
 .base-card {
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-md);
     box-shadow: 0 0 0 transparent;
     flex: 1;
     transition: box-shadow var(--duration-slow) var(--ease-in-out);
@@ -39,8 +39,8 @@ const props = defineProps({
 }
 
 .secondary {
-    background-color: var(--color-secondary);
-    border: var(--width-thin) solid var(--color-secondary-hover);
+    background-color: var(--color-background-muted);
+    border: var(--width-thin) solid var(--color-primary-border);
 }
 
 .secondary:hover {

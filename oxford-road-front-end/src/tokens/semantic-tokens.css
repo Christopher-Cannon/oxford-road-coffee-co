@@ -3,12 +3,11 @@
     color-scheme: light;
 
     /* Page and container surfaces */
-    --color-background: var(--color-white);
+    --color-background: var(--color-gray-50);
+    --color-background-muted: var(--color-gray-100);
     --color-background-inverse: var(--color-black);
     --color-surface: var(--color-green-light);
-    --color-surface-overlay: rgb(
-        from var(--color-gray-900) r g b / var(--opacity-50)
-    );
+    --color-overlay: rgb(from var(--color-gray-900) r g b / var(--opacity-50));
 
     /* Brand and interactive colours */
     --color-primary: var(--color-emerald-400);
@@ -61,7 +60,7 @@
 
     /* Typography colour */
     --color-text: var(--color-black);
-    --color-text-inverse: var(--color-white);
+    --color-text-inverse: var(--color-gray-50);
     --color-text-primary: var(--color-emerald-800);
     --color-text-secondary: var(--color-amber-900);
     --color-text-accent: var(--color-rose-800);

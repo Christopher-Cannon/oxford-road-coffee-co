@@ -48,7 +48,7 @@ const props = defineProps({
 }
 
 .rounded {
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-md);
 }
 
 @media (min-width: 56rem) {

@@ -99,9 +99,7 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton variant="secondary">
-                                See More
-                            </BaseButton>
+                            <BaseButton variant="light"> See More </BaseButton>
                         </Center>
                     </Stack>
                 </TextCard>
@@ -116,9 +114,7 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton variant="secondary">
-                                See More
-                            </BaseButton>
+                            <BaseButton variant="light"> See More </BaseButton>
                         </Center>
                     </Stack>
                 </TextCard>
@@ -133,9 +129,7 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton variant="secondary">
-                                See More
-                            </BaseButton>
+                            <BaseButton variant="light"> See More </BaseButton>
                         </Center>
                     </Stack>
                 </TextCard>
@@ -253,7 +247,7 @@ const galleryImages = [
         </Container>
     </Section>
 
-    <Section class="bg-subtle">
+    <Section class="bg-primary-subtle">
         <Container>
             <SectionHeading>Auto Grid</SectionHeading>
 
@@ -338,9 +332,7 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton variant="secondary">
-                                See More
-                            </BaseButton>
+                            <BaseButton variant="light"> See More </BaseButton>
                         </Center>
                     </Stack>
                 </ImageCard>
@@ -355,9 +347,7 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton variant="secondary">
-                                See More
-                            </BaseButton>
+                            <BaseButton variant="light"> See More </BaseButton>
                         </Center>
                     </Stack>
                 </ImageCard>
@@ -456,7 +446,7 @@ const galleryImages = [
         </div>
     </FullScreenImageGallery>
 
-    <Section>
+    <Section class="bg-primary-subtle">
         <Container>
             <SectionHeading>Over Under Layout</SectionHeading>
 
@@ -478,7 +468,7 @@ const galleryImages = [
         </Container>
     </Section>
 
-    <Section class="bg-subtle">
+    <Section>
         <Container>
             <SectionHeading centred>Get In Touch</SectionHeading>
 

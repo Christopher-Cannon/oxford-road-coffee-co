@@ -118,7 +118,7 @@ onUnmounted(() => {
 }
 
 .gallery-overlay {
-    background-color: var(--color-surface-overlay);
+    background-color: var(--color-overlay);
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -135,9 +135,9 @@ onUnmounted(() => {
 }
 
 .card-button {
-    background-color: var(--color-surface-overlay);
-    border: var(--width-thin) solid var(--color-secondary-dark);
-    border-radius: var(--radius-lg);
+    background-color: var(--color-overlay);
+    border: var(--width-thin) solid var(--color-primary-dark);
+    border-radius: var(--radius-md);
     color: var(--color-text-inverse);
     cursor: pointer;
     backdrop-filter: blur(3px);

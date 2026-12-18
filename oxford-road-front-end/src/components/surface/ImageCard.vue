@@ -40,7 +40,7 @@ const props = defineProps({
 
 <style scoped>
 .image {
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-md);
     display: block;
     transition: border-radius var(--duration-normal) var(--ease-in-out);
 }

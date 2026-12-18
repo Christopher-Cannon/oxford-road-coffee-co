@@ -22,7 +22,10 @@ classList += props.invert ? ` invert-fg` : ``;
 </script>
 
 <template>
-    <h2 class="h2" :class="classList">
+    <h2
+        class="h2"
+        :class="classList"
+    >
         <slot />
     </h2>
 </template>
@@ -41,7 +44,7 @@ classList += props.invert ? ` invert-fg` : ``;
     position: absolute;
     bottom: 0;
     height: 5px;
-    width: 5rem;
+    width: 10rem;
 }
 
 .section-heading::after {
@@ -53,7 +56,7 @@ classList += props.invert ? ` invert-fg` : ``;
 }
 
 .section-heading-centred::after {
-    left: calc(50% - 2.5rem);
+    left: calc(50% - 5rem);
 }
 
 .invert-fg {

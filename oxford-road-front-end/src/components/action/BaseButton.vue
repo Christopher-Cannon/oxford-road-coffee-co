@@ -3,7 +3,7 @@
  * A standard button with several customisation options.
  *
  * variant, String:
- *      Either primary, secondary, accent, success, warning or danger.
+ *      Either primary, secondary, accent, light, success, warning or danger.
  * link, Object{href, external}:
  *      The button acts as a hyperlink.
  * ghost, Boolean:
@@ -33,9 +33,14 @@ const props = defineProps({
 });
 
 let classList = "button";
-classList += ["secondary", "accent", "success", "warning", "danger"].includes(
-    props.variant,
-)
+classList += [
+    "secondary",
+    "accent",
+    "light",
+    "success",
+    "warning",
+    "danger",
+].includes(props.variant)
     ? ` ${props.variant}`
     : ` primary`;
 classList += props.ghost ? ` ghost` : ``;
@@ -51,7 +56,11 @@ classList += props.big ? ` big` : ``;
     >
         <slot />
     </a>
-    <button v-else :class="classList" :disabled="props.disabled">
+    <button
+        v-else
+        :class="classList"
+        :disabled="props.disabled"
+    >
         <slot />
     </button>
 </template>
@@ -80,8 +89,9 @@ classList += props.big ? ` big` : ``;
 }
 
 .primary:hover {
-    background-color: var(--color-primary-hover);
-    border-color: var(--color-primary-hover);
+    background-color: var(--color-primary-dark);
+    border-color: var(--color-primary-dark);
+    color: var(--color-text-inverse);
 }
 
 .primary:disabled {
@@ -93,7 +103,7 @@ classList += props.big ? ` big` : ``;
 .secondary {
     background-color: var(--color-secondary);
     border-color: var(--color-secondary);
-    color: var(--color-text);
+    color: var(--color-text-inverse);
 }
 
 .secondary:hover {
@@ -121,6 +131,24 @@ classList += props.big ? ` big` : ``;
 .accent:disabled {
     background-color: var(--color-accent-disabled);
     border-color: var(--color-accent-disabled);
+    color: var(--color-text-disabled);
+}
+
+.light {
+    background-color: var(--color-background-muted);
+    border-color: var(--color-primary-border);
+    color: var(--color-text);
+}
+
+.light:hover {
+    background-color: var(--color-primary-dark);
+    border-color: var(--color-primary-dark);
+    color: var(--color-text-inverse);
+}
+
+.light:disabled {
+    background-color: var(--color-background-muted);
+    border-color: var(--color-primary-disabled);
     color: var(--color-text-disabled);
 }
 

@@ -98,15 +98,35 @@ img {
     width: 100%;
 }
 
-.bg-subtle {
+.bg-primary-dark {
+    background-color: var(--color-primary-dark);
+}
+
+.bg-primary-subtle {
     background-color: var(--color-primary-subtle);
+}
+
+.bg-secondary-dark {
+    background-color: var(--color-secondary-dark);
+}
+
+.bg-secondary-subtle {
+    background-color: var(--color-secondary-subtle);
+}
+
+.bg-accent-dark {
+    background-color: var(--color-accent-dark);
+}
+
+.bg-accent-subtle {
+    background-color: var(--color-accent-subtle);
 }
 
 .form-input,
 .textarea {
     background-color: var(--color-background);
-    border: var(--width-normal) solid var(--color-primary-muted);
-    border-radius: var(--radius-lg);
+    border: var(--width-normal) solid var(--color-primary);
+    border-radius: var(--radius-md);
     display: block;
     margin-bottom: 1rem;
     padding: 0.25rem 0.5rem;

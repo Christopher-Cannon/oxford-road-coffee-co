@@ -23,8 +23,14 @@ const props = defineProps({
         <div class="text">
             <slot />
         </div>
-        <div class="image" :class="props.invert ? `move-first` : ``">
-            <img :src="props.src" :alt="props.alt ? props.alt : ``" />
+        <div
+            class="image"
+            :class="props.invert ? `move-first` : ``"
+        >
+            <img
+                :src="props.src"
+                :alt="props.alt ? props.alt : ``"
+            />
         </div>
     </div>
 </template>
@@ -59,8 +65,8 @@ const props = defineProps({
     }
 
     .image {
-        border-top-left-radius: var(--radius-xl);
-        border-bottom-left-radius: var(--radius-xl);
+        /* border-top-left-radius: var(--radius-xl);
+        border-bottom-left-radius: var(--radius-xl); */
     }
 
     .image img {
@@ -70,8 +76,8 @@ const props = defineProps({
     .move-first {
         border-top-left-radius: 0;
         border-bottom-left-radius: 0;
-        border-top-right-radius: var(--radius-xl);
-        border-bottom-right-radius: var(--radius-xl);
+        /* border-top-right-radius: var(--radius-xl);
+        border-bottom-right-radius: var(--radius-xl); */
         order: -1;
     }
 }
