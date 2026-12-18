@@ -81,7 +81,7 @@ import Container from "../foundation/Container.vue";
 
 <style scoped>
 .page-footer {
-    background-color: var(--color-primary);
+    background-color: var(--color-accent-subtle);
     padding-top: 2rem;
     padding-bottom: 2rem;
 }
