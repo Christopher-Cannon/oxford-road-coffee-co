@@ -64,10 +64,10 @@ const props = defineProps({
         width: 50%;
     }
 
-    .image {
-        /* border-top-left-radius: var(--radius-xl);
-        border-bottom-left-radius: var(--radius-xl); */
-    }
+    /* .image {
+        border-top-left-radius: var(--radius-xl);
+        border-bottom-left-radius: var(--radius-xl);
+    } */
 
     .image img {
         height: 100cqh;
