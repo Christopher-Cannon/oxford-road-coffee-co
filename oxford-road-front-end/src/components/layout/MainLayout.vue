@@ -9,9 +9,12 @@ import PageHeader from "../navigation/PageHeader.vue";
 </script>
 
 <template>
-    <div class="page-wrapper" id="top">
-        <!-- <PageHeader /> -->
-        <FloatingHeader />
+    <div
+        class="page-wrapper"
+        id="top"
+    >
+        <PageHeader />
+        <!-- <FloatingHeader /> -->
         <main class="flex-1">
             <RouterView />
         </main>

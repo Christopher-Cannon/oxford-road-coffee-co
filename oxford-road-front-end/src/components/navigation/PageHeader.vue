@@ -2,8 +2,8 @@
     <header class="page-header">
         <Container class="page-header-contents">
             <div class="top-row">
-                <h1 class="h2">
-                    <router-link to="/#top"> TITLE </router-link>
+                <h1 class="h4">
+                    <RouterLink to="/#top"> OXFORD ROAD COFFEE CO </RouterLink>
                 </h1>
 
                 <div class="icon-container">
@@ -24,12 +24,22 @@
                 </div>
             </div>
 
-            <nav :class="navIsVisible ? `` : `hide-mobile`">
+            <nav
+                class="navigation"
+                :class="navIsVisible ? `` : `hide-mobile`"
+            >
                 <ul class="nav-list">
-                    <li v-for="link in navLinks" :key="link.label">
-                        <router-link :to="link.path" class="nav-link">{{
-                            link.label
-                        }}</router-link>
+                    <li
+                        v-for="link in navLinks"
+                        :key="link.label"
+                        class="nav-item"
+                    >
+                        <RouterLink
+                            :to="link.path"
+                            class="nav-link"
+                        >
+                            {{ link.label }}
+                        </RouterLink>
                     </li>
                     <!-- <li class="icon-container">
                         <DarkModeToggle class="hide-mobile" />
@@ -59,7 +69,7 @@ watch(
 
 <style scoped>
 .page-header {
-    background-color: var(--color-primary);
+    background-color: var(--color-background);
 }
 
 .page-header-contents,
@@ -89,8 +99,8 @@ watch(
     .top-row {
         display: flex;
         justify-content: space-between;
-        padding-top: 0.25rem;
-        padding-bottom: 0.25rem;
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
         width: 100%;
     }
 
@@ -103,17 +113,17 @@ watch(
         margin-bottom: 0.25rem;
     }
 
-    nav,
-    li {
+    .navigation,
+    .nav-item {
         text-align: center;
         width: 100%;
     }
 
-    li {
+    .nav-item {
         background-color: var(--color-primary-muted);
     }
 
-    li:hover {
+    .nav-item:hover {
         background-color: var(--color-primary-hover);
     }
 
@@ -170,15 +180,15 @@ watch(
 /* Desktop */
 @media (min-width: 48rem) {
     .page-header {
-        padding-top: 0.25rem;
-        padding-bottom: 0.25rem;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
     }
 
     .page-header-contents {
         justify-content: space-between;
+        gap: 1rem;
     }
 
-    .page-header-contents,
     .nav-list {
         flex-direction: row;
         gap: 2rem;

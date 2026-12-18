@@ -2,24 +2,38 @@
     <footer class="page-footer">
         <Container>
             <div class="logo">
-                <p class="logo-text">TITLE</p>
+                <p class="logo-text">OXFORD ROAD COFFEE CO</p>
             </div>
 
             <div class="links">
                 <div class="link-block">
-                    <p class="block-title h5 uppercase">Company</p>
-
-                    <ul class="link-list">
-                        <li><a href="#" class="footer-link">About</a></li>
-                        <li><a href="#" class="footer-link">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="link-block">
                     <p class="block-title h5 uppercase">Resources</p>
 
                     <ul class="link-list">
-                        <li><a href="#" class="footer-link">Blog</a></li>
-                        <li><a href="#" class="footer-link">Events</a></li>
+                        <li>
+                            <RouterLink
+                                href="/about"
+                                class="footer-link"
+                            >
+                                Our Story
+                            </RouterLink>
+                        </li>
+                        <li>
+                            <RouterLink
+                                href="/events"
+                                class="footer-link"
+                            >
+                                What's On
+                            </RouterLink>
+                        </li>
+                        <li>
+                            <RouterLink
+                                href="/contact"
+                                class="footer-link"
+                            >
+                                Find Us
+                            </RouterLink>
+                        </li>
                     </ul>
                 </div>
                 <div class="link-block">
@@ -27,22 +41,35 @@
 
                     <ul class="link-list">
                         <li>
-                            <a href="#" class="footer-link">
+                            <a
+                                href="#"
+                                class="footer-link"
+                            >
                                 Terms &amp; Conditions
                             </a>
                         </li>
                         <li>
-                            <a href="#" class="footer-link">Privacy Policy</a>
+                            <a
+                                href="#"
+                                class="footer-link"
+                            >
+                                Privacy Policy
+                            </a>
                         </li>
                         <li>
-                            <a href="#" class="footer-link">Cookie Settings</a>
+                            <a
+                                href="#"
+                                class="footer-link"
+                            >
+                                Cookie Settings
+                            </a>
                         </li>
                     </ul>
                 </div>
             </div>
 
             <div class="copyright">
-                <p>TITLE &copy;2026</p>
+                <p>OXFORD ROAD COFFEE CO &copy;2026</p>
             </div>
         </Container>
     </footer>
@@ -55,11 +82,13 @@ import Container from "../foundation/Container.vue";
 <style scoped>
 .page-footer {
     background-color: var(--color-primary);
+    padding-top: 2rem;
+    padding-bottom: 2rem;
 }
 
 .logo-text {
     font-family: var(--font-family-serif);
-    font-size: var(--text-display);
+    font-size: var(--text-heading-3);
     font-weight: var(--font-weight-black);
 }
 
@@ -117,6 +146,11 @@ import Container from "../foundation/Container.vue";
 }
 
 @media (min-width: 40rem) {
+    .page-footer {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+
     .links {
         flex-direction: row;
     }
