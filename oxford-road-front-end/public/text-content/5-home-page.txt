@@ -1,0 +1,42 @@
+Menu section
+Headline: Something good is brewing.
+
+From our carefully prepared coffees to the freshly baked treats behind the counter, there's always something worth stopping for.
+
+Feature three products on the homepage:
+- Flat White – £3.40
+- Almond Croissant – £3.50
+- Chocolate Fudge Cake – £4.20
+Button: View the full menu
+
+
+Reading room section
+Headline: Your next favourite reading spot.
+
+We never planned to become a reading room. It just happened.
+
+Somewhere along the way, our customers started bringing books, sharing stories and making themselves comfortable. We decided to embrace it.
+
+Now, our shelves are filled with donated books, our corners are designed for getting comfortable, and our events bring readers together from across Manchester.
+
+You don't need a library card. Just bring yourself.
+
+Button: Explore our reading space
+
+
+Community section
+Headline: There's always something happening.
+
+From monthly book clubs to creative workshops and poetry evenings, we're proud to be a place where people can come together.
+
+Whether you're a regular or visiting for the first time, you're always welcome.
+
+Button: See what's on
+
+
+Homepage closing statement
+Headline: Your seat is waiting.
+
+Good coffee, something sweet and a little time to yourself. What are you waiting for?
+
+Button: Find us

@@ -1,0 +1,52 @@
+Coffee
+Made with freshly ground speciality coffee beans and your choice of milk.
+
+Drink	Description	Price
+Espresso	A short, rich and intense coffee	£2.50
+Americano	Espresso topped with hot water	£3.00
+Flat White	Double espresso with silky steamed milk	£3.40
+Cappuccino	Espresso, steamed milk and a soft foam finish	£3.50
+Latte	Smooth espresso with plenty of steamed milk	£3.60
+Mocha	Espresso, chocolate and steamed milk	£3.90
+Caramel Latte	Our classic latte with caramel sweetness	£4.00
+Iced Latte	Chilled espresso and milk over ice	£3.80
+
+
+Tea & Other Drinks
+Tea and other drinks are additional menu offerings alongside our eight signature coffees.
+
+Drink	Description	Price
+English Breakfast Tea	Traditional black tea, served your way	£2.70
+Earl Grey	Fragrant black tea with bergamot	£2.90
+Chai Latte	Spiced chai blended with steamed milk	£3.80
+Matcha Latte	Earthy Japanese green tea with milk	£4.00
+Hot Chocolate	Rich chocolate topped with optional marshmallows	£3.80
+Iced Matcha	Chilled matcha and milk over ice	£4.20
+
+
+Freshly baked
+Baked fresh or carefully sourced from independent local bakers. Our selection changes with the seasons.
+
+Bake	Description	Price
+Butter Croissant	Flaky, golden and buttery	£2.80
+Almond Croissant	Filled with almond cream and topped with flaked almonds	£3.50
+Cinnamon Roll	Soft dough with cinnamon sugar and icing	£3.40
+Blueberry Muffin	Light, fluffy and packed with blueberries	£3.20
+Chocolate Chip Cookie	Soft-centred with generous chocolate chunks	£2.60
+Triple Chocolate Brownie	Rich, fudgy and full of chocolate	£3.50
+Lemon Drizzle Cake	Light sponge with a zesty lemon glaze	£3.80
+Carrot Cake	Spiced sponge with cream cheese frosting	£4.00
+Chocolate Fudge Cake	Layers of rich chocolate sponge and fudge icing	£4.20
+Banana Bread	Moist homemade-style banana loaf	£3.20
+
+
+Menu notes
+The following information should appear near the bottom of the menu:
+- Alternative milks available, including oat and soya.
+- Decaffeinated coffee available on request.
+- Additional espresso shot: £0.60.
+- Syrup additions: £0.50.
+- Some baked goods contain nuts, dairy, gluten or eggs.
+- Please speak to a member of staff about allergens before ordering.
+
+Prices and product availability are indicative and subject to confirmation before publication.

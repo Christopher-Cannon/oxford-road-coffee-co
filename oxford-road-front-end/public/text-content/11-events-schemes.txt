@@ -1,0 +1,37 @@
+The Margin Book Club
+Monthly event
+A relaxed monthly gathering where readers discuss a selected book over coffee. Open to all reading abilities and genres.
+
+Open Mic & Poetry Nights
+Monthly event
+An opportunity for local poets, writers and performers to share their work in a welcoming, informal environment.
+
+Sunday Slowdowns
+Monthly event
+A slower Sunday morning featuring journaling, creative writing and mindful activities. Coffee and pastries included in selected sessions.
+
+The Mug Club
+Ongoing scheme
+Our customer loyalty scheme. Collect nine stamps on qualifying drinks and receive your tenth drink free.
+
+Take a Book, Leave a Book
+Ongoing scheme
+Our community book exchange encourages customers to donate books they have finished and discover something new.
+
+
+Headline: Something to look forward to.
+
+There's always something happening at Margin & Mug.
+
+We host a selection of informal gatherings, creative workshops and literary events throughout the year. Whether you're a keen reader, an aspiring writer or simply looking to meet new people, there's something for you.
+
+Keep an eye on our events calendar to see what's coming up.
+
+---
+
+Website functionality requested:
+- Upcoming events displayed as individual cards.
+- Date, time, location and event description.
+- Booking or registration links where necessary.
+- Event photographs and recaps.
+- An enquiry option for people interested in hosting their own event.

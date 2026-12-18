@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+/* Override tailwind breakpoints */
+@theme {
+    --breakpoint-*: initial;
+    --breakpoint-xs: 40rem;
+    --breakpoint-sm: 48rem;
+    --breakpoint-md: 56rem;
+    --breakpoint-lg: 64rem;
+    --breakpoint-xl: 80rem;
+    --breakpoint-2xl: 96rem;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: clamp(var(--min-text-size), 17px + 0.24vw, var(--max-text-size));
+}
+
+body {
+    background-color: var(--color-background);
+    margin: 0;
+    line-height: var(--line-height-normal);
+    min-height: 100vh;
+    min-height: 100dvh;
+    position: relative;
+}
+
+body,
+input,
+textarea,
+button {
+    color: var(--color-text);
+    font-family: var(--font-family-sans);
+    font-size: var(--text-body-sm);
+}
+
+button {
+    cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-family-serif);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-tighter);
+}
+
+.sans {
+    font-family: var(--font-family-sans);
+}
+
+.serif {
+    font-family: var(--font-family-serif);
+}
+
+.display {
+    font-family: var(--font-family-display);
+}
+
+.h1 {
+    font-size: var(--text-heading-1);
+}
+
+.h2 {
+    font-size: var(--text-heading-2);
+}
+
+.h3 {
+    font-size: var(--text-heading-3);
+}
+
+.h4 {
+    font-size: var(--text-heading-4);
+}
+
+.h5 {
+    font-size: var(--text-heading-5);
+}
+
+.lead {
+    font-size: var(--text-body-md);
+}
+
+.text-shadow {
+    text-shadow: 2px 2px 5px var(--color-secondary-dark);
+}
+
+img {
+    display: block;
+    object-fit: cover;
+    width: 100%;
+}
+
+.bg-subtle {
+    background-color: var(--color-primary-subtle);
+}
+
+.form-input,
+.textarea {
+    background-color: var(--color-background);
+    border: var(--width-normal) solid var(--color-primary-muted);
+    border-radius: var(--radius-lg);
+    display: block;
+    margin-bottom: 1rem;
+    padding: 0.25rem 0.5rem;
+    max-width: 100%;
+    min-width: 100%;
+}
+
+.form-input:focus,
+.textarea:focus {
+    border: var(--width-normal) solid var(--color-primary-active);
+    outline: var(--color-primary-active) solid var(--width-normal);
+}
+
+.textarea {
+    min-height: 7rem;
+}
+
+.no-scroll {
+    overflow-y: hidden;
+}
+
+@media (max-width: 47.99rem) {
+    .hide-mobile {
+        display: none;
+    }
+}
+
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+    .hide-tablet {
+        display: none;
+    }
+}
+
+@media (min-width: 64rem) {
+    .hide-desktop {
+        display: none;
+    }
+}
