@@ -4,18 +4,24 @@ import items from "../data/items";
 
 <template>
     <div class="centred-wrapper">
-        ItemBrowser
+        Events
 
         <hr />
 
         <ul>
-            <li v-for="item in items" :key="item.id">
-                <router-link :to="`/item-browser/${item.id}`" class="link">{{
-                    item.title
-                }}</router-link>
+            <li
+                v-for="item in items"
+                :key="item.id"
+            >
+                <RouterLink
+                    :to="`/item-browser/${item.id}`"
+                    class="link"
+                >
+                    {{ item.title }}
+                </RouterLink>
             </li>
         </ul>
     </div>
 </template>
 
-<style></style>
+<style scoped></style>

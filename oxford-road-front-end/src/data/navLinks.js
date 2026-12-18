@@ -1,8 +1,8 @@
 const navLinks = [
-    { path: "/services", label: "Services" },
+    { path: "/menu", label: "Menu" },
     { path: "/about", label: "About" },
     { path: "/contact", label: "Contact" },
-    { path: "/articles", label: "Articles" },
+    { path: "/events", label: "Events" },
 ];
 
 export default navLinks;

@@ -2,4 +2,4 @@
     <div class="centred-wrapper">Contact</div>
 </template>
 
-<style></style>
+<style scoped></style>

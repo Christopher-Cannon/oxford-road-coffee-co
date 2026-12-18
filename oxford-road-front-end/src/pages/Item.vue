@@ -8,13 +8,16 @@ const item = computed(() => items.find((item) => item.id === id));
 
 <template>
     <div class="centred-wrapper">
-        Item
+        Event
 
         <hr />
 
-        <router-link to="/item-browser" class="link"
-            >Back to Item Browser...</router-link
+        <RouterLink
+            to="/item-browser"
+            class="link"
         >
+            Back to events...
+        </RouterLink>
 
         <hr />
 
@@ -24,7 +27,7 @@ const item = computed(() => items.find((item) => item.id === id));
         </div>
 
         <div v-else>
-            <p>Couldn't find that item</p>
+            <p>Couldn't find that event.</p>
         </div>
     </div>
 </template>

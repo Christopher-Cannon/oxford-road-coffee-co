@@ -366,7 +366,10 @@ const galleryImages = [
     </Section>
 
     <SplitGrid>
-        <SplitLayout src="/images/mountain.avif" alt="A mountain peak at dawn.">
+        <SplitLayout
+            src="/images/mountain.avif"
+            alt="A mountain peak at dawn."
+        >
             <Stack>
                 <h2 class="h2">A New Kind Of Agency</h2>
 
@@ -420,15 +423,24 @@ const galleryImages = [
             <SectionHeading>Take It From Our Clients</SectionHeading>
 
             <Row class="gap-[1rem]">
-                <Testimonial name="John Smith" jobTitle="XYZ inc. CEO">
+                <Testimonial
+                    name="John Smith"
+                    jobTitle="XYZ inc. CEO"
+                >
                     Lorem ipsum dolor sit amet consectetur adipisicing elit.
                     Error maiores consequuntur aut numquam!
                 </Testimonial>
-                <Testimonial name="Jane Doe" jobTitle="Company ABC Founder">
+                <Testimonial
+                    name="Jane Doe"
+                    jobTitle="Company ABC Founder"
+                >
                     Lorem ipsum dolor sit amet, consectetur adipisicing elit.
                     Expedita a aut dolores voluptatibus eveniet qui et autem.
                 </Testimonial>
-                <Testimonial name="Abel Taylor" jobTitle="Freelancer">
+                <Testimonial
+                    name="Abel Taylor"
+                    jobTitle="Freelancer"
+                >
                     Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                     Quo maxime optio ipsam omnis nulla.
                 </Testimonial>
@@ -470,15 +482,29 @@ const galleryImages = [
         <Container>
             <SectionHeading centred>Get In Touch</SectionHeading>
 
-            <BaseForm name="contact-form" action="http://localhost:5173">
+            <BaseForm
+                name="contact-form"
+                action="http://localhost:5173"
+            >
                 <label for="fullname">Full Name</label>
-                <input type="text" name="fullname" class="form-input" />
+                <input
+                    type="text"
+                    name="fullname"
+                    class="form-input"
+                />
 
                 <label for="email">Email Address</label>
-                <input type="email" name="email" class="form-input" />
+                <input
+                    type="email"
+                    name="email"
+                    class="form-input"
+                />
 
                 <label for="message">Message</label>
-                <textarea name="message" class="textarea"></textarea>
+                <textarea
+                    name="message"
+                    class="textarea"
+                ></textarea>
 
                 <BaseButton>Submit</BaseButton>
             </BaseForm>
