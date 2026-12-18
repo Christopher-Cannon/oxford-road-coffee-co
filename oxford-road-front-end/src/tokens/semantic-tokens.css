@@ -11,54 +11,69 @@
     );
 
     /* Brand and interactive colours */
-    --color-primary: var(--color-brown);
-    --color-primary-dark: var(--color-brown-darker);
+    --color-primary: var(--color-emerald-400);
+    --color-primary-dark: var(--color-emerald-900);
     --color-primary-muted: rgb(
-        from var(--color-brown-dark) r g b / var(--opacity-50)
+        from var(--color-emerald-200) r g b / var(--opacity-50)
     );
-    --color-primary-hover: var(--color-brown);
-    --color-primary-active: var(--color-brown);
-    --color-primary-border: var(--color-brown-dark);
-    --color-primary-border-hover: var(--color-brown);
+    --color-primary-hover: var(--color-emerald-500);
+    --color-primary-active: var(--color-emerald-500);
+    --color-primary-border: var(--color-emerald-600);
+    --color-primary-border-hover: var(--color-emerald-700);
     --color-primary-border-active: var(--color-brown);
     --color-primary-border-focus: var(--color-brown);
-    --color-primary-subtle: var(--color-brown-light);
+    --color-primary-subtle: var(--color-emerald-100);
+    --color-primary-disabled: var(--color-emerald-200);
     --color-primary-overlay: rgb(
-        from var(--color-brown-dark) r g b / var(--opacity-50)
+        from var(--color-emerald-900) r g b / var(--opacity-50)
     );
 
-    --color-secondary: var(--color-red);
-    --color-secondary-dark: var(--color-red-dark);
-    --color-secondary-hover: var(--color-red-light);
-    --color-secondary-border: var(--color-red-dark);
-    --color-secondary-border-hover: var(--color-red);
-    --color-secondary-border-active: var(--color-red);
-    --color-secondary-border-focus: var(--color-red);
-    --color-secondary-subtle: var(--color-red-lighter);
+    --color-secondary: var(--color-amber-900);
+    --color-secondary-dark: var(--color-amber-950);
+    --color-secondary-muted: rgb(
+        from var(--color-amber-200) r g b / var(--opacity-50)
+    );
+    --color-secondary-hover: var(--color-amber-800);
+    --color-secondary-active: var(--color-amber-800);
+    --color-secondary-border: var(--color-amber-950);
+    --color-secondary-border-hover: var(--color-amber-950);
+    --color-secondary-border-active: var(--color-amber-950);
+    --color-secondary-border-focus: var(--color-amber-950);
+    --color-secondary-subtle: var(--color-amber-100);
+    --color-secondary-disabled: var(--color-amber-200);
+    --color-secondary-overlay: rgb(
+        from var(--color-amber-950) r g b / var(--opacity-50)
+    );
 
-    --color-accent: var(--color-green);
-    --color-accent-dark: var(--color-green-dark);
-    --color-accent-hover: var(--color-green-light);
-    --color-accent-border: var(--color-green-dark);
-    --color-accent-border-hover: var(--color-green);
-    --color-accent-border-active: var(--color-green);
-    --color-accent-border-focus: var(--color-green);
-    --color-accent-subtle: var(--color-green-lighter);
+    --color-accent: var(--color-rose-400);
+    --color-accent-dark: var(--color-rose-900);
+    --color-accent-muted: rgb(
+        from var(--color-rose-200) r g b / var(--opacity-50)
+    );
+    --color-accent-hover: var(--color-rose-500);
+    --color-accent-active: var(--color-rose-500);
+    --color-accent-border: var(--color-rose-600);
+    --color-accent-border-hover: var(--color-rose-700);
+    --color-accent-border-active: var(--color-brown);
+    --color-accent-border-focus: var(--color-brown);
+    --color-accent-subtle: var(--color-rose-100);
+    --color-accent-disabled: var(--color-rose-200);
 
     /* Typography colour */
     --color-text: var(--color-black);
     --color-text-inverse: var(--color-white);
-    --color-text-primary: var(--color-brown-dark);
-    --color-text-secondary: var(--color-red-dark);
-    --color-text-accent: var(--color-green-dark);
+    --color-text-primary: var(--color-emerald-800);
+    --color-text-secondary: var(--color-amber-900);
+    --color-text-accent: var(--color-rose-800);
     --color-text-muted: var(--color-gray-700);
-    --color-text-link: var(--color-red-dark);
-    --color-text-link-hover: var(--color-red);
+    --color-text-disabled: var(--color-gray-700);
+    --color-text-link: var(--color-rose-700);
+    --color-text-link-hover: var(--color-rose-600);
     --color-text-selected: var(--color-amber-300);
-    --color-text-placeholder: var(--color-red-light);
+    --color-text-placeholder: var(--color-rose-400);
 
     /* Outline colour */
-    --color-focus-ring: var(--color-red-light);
+    --color-focus-ring: var(--color-rose-500);
 }
 
 /* [data-theme="dark"] {
