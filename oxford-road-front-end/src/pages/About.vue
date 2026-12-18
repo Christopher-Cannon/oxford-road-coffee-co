@@ -4,10 +4,18 @@ import SplitLayout from "../components/marketing/SplitLayout.vue";
 import SplitGrid from "../components/marketing/SplitGrid.vue";
 import Stack from "../components/layout/Stack.vue";
 import Center from "../components/layout/Center.vue";
+import Section from "../components/foundation/Section.vue";
+import Container from "../components/foundation/Container.vue";
 </script>
 
 <template>
-    <SplitGrid>
+    <Section invert>
+        <Container>
+            <h1 class="h1 text-center text-white">Our Story</h1>
+        </Container>
+    </Section>
+
+    <SplitGrid class="max-xs:mt-[4rem]">
         <SplitLayout
             src="/images/mountain.avif"
             alt="A mountain peak at dawn."
