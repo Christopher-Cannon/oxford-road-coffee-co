@@ -15,30 +15,39 @@ import Container from "../components/foundation/Container.vue";
         </Container>
     </Section>
 
+    <Section class="bg-primary-subtle">
+        <Container>
+            <Stack>
+                <h2 class="h2">Where It All Began...</h2>
+
+                <p class="lead">
+                    Oxford Road Coffee Co opened in 2022 with a relatively
+                    simple idea: to create a welcoming independent coffee shop
+                    where people could enjoy properly made coffee, freshly baked
+                    goods and a little time away from the demands of everyday
+                    life.
+                </p>
+            </Stack>
+        </Container>
+    </Section>
+
     <SplitGrid class="max-xs:mt-[4rem]">
         <SplitLayout
             src="/images/mountain.avif"
             alt="A mountain peak at dawn."
         >
             <Stack>
-                <h2 class="h2">A New Kind Of Agency</h2>
-
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut
-                    maxime incidunt delectus accusamus. Dolor quo fuga eius ea.
-                </p>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Omnis ipsam sed molestiae, praesentium veritatis officia.
-                </p>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Quisquam.
+                <p class="lead">
+                    Situated between the University of Manchester and Manchester
+                    Metropolitan University, we figured we'd be popular with
+                    students looking for somewhere to grab coffee and a snack
+                    between lectures.
                 </p>
 
-                <Center>
-                    <BaseButton> See More </BaseButton>
-                </Center>
+                <p class="lead">
+                    It turned out that our customers wanted something a little
+                    different instead.
+                </p>
             </Stack>
         </SplitLayout>
 
@@ -48,22 +57,17 @@ import Container from "../components/foundation/Container.vue";
             invert
         >
             <Stack>
-                <h2 class="h2">A New Kind Of Agency</h2>
-
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut
-                    maxime. Dolor sit, ad dolor.
+                <p class="lead">
+                    While students were a common sight in our first few months,
+                    we began noticing more and more folk bringing novels,
+                    swapping recommendations and spending entire afternoons
+                    reading.
                 </p>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Quis architecto reprehenderit consequatur nihil consequuntur
-                    quaerat sapiente? Voluptates?
-                </p>
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
 
-                <Center>
-                    <BaseButton> See More </BaseButton>
-                </Center>
+                <p class="lead">
+                    It turns out we were at the focal point of a number of book
+                    stores and the university library.
+                </p>
             </Stack>
         </SplitLayout>
         <SplitLayout
@@ -71,24 +75,17 @@ import Container from "../components/foundation/Container.vue";
             alt="A mountain peak at dawn."
         >
             <Stack>
-                <h2 class="h2">A New Kind Of Agency</h2>
-
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut
-                    maxime incidunt delectus accusamus. Dolor quo fuga eius ea.
-                </p>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Omnis ipsam sed molestiae, praesentium veritatis officia.
-                </p>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Quisquam.
+                <p class="lead">
+                    It happened quite organically. Our comfortable seating,
+                    quieter atmosphere, accessible location and small collection
+                    of second-hand books made us an appealing alternative to the
+                    university library.
                 </p>
 
-                <Center>
-                    <BaseButton> See More </BaseButton>
-                </Center>
+                <p class="lead">
+                    People started treating the shop as their own little reading
+                    room.
+                </p>
             </Stack>
         </SplitLayout>
 
@@ -98,22 +95,12 @@ import Container from "../components/foundation/Container.vue";
             invert
         >
             <Stack>
-                <h2 class="h2">A New Kind Of Agency</h2>
-
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut
-                    maxime. Dolor sit, ad dolor.
+                <p class="lead">
+                    Leaning into this trend, we introduced more bookshelves,
+                    expanded our collection of books, installed appropriate
+                    reading lamps and a small book-exchange corner with
+                    comfortable armchairs.
                 </p>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Quis architecto reprehenderit consequatur nihil consequuntur
-                    quaerat sapiente? Voluptates?
-                </p>
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
-
-                <Center>
-                    <BaseButton> See More </BaseButton>
-                </Center>
             </Stack>
         </SplitLayout>
     </SplitGrid>
