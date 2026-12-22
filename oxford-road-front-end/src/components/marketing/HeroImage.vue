@@ -12,11 +12,7 @@ import Container from "../foundation/Container.vue";
         <div class="overlay"></div>
 
         <Container class="content">
-            <h1 class="h1 title">Change Is Coming</h1>
-
-            <p class="lead">It should be here any moment.</p>
-
-            <BaseButton :big="true">Find Out More</BaseButton>
+            <slot />
         </Container>
     </div>
 </template>
@@ -49,15 +45,5 @@ import Container from "../foundation/Container.vue";
     position: relative;
     text-align: center;
     z-index: var(--z-index-raised);
-}
-
-.title {
-    font-weight: var(--font-weight-medium);
-    margin: 0;
-}
-
-.lead {
-    margin-top: 2rem;
-    margin-bottom: 2rem;
 }
 </style>

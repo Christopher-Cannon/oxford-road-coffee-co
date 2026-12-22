@@ -1,5 +1,5 @@
 <script setup>
-import Hero from "../components/marketing/Hero.vue";
+import HeroImage from "../components/marketing/HeroImage.vue";
 import Container from "../components/foundation/Container.vue";
 import Section from "../components/foundation/Section.vue";
 import Stack from "../components/layout/Stack.vue";
@@ -50,7 +50,17 @@ const galleryImages = [
 </script>
 
 <template>
-    <Hero />
+    <HeroImage>
+        <Stack>
+            <h1 class="h1 title">Change Is Coming</h1>
+
+            <p class="lead">It should be here any moment.</p>
+
+            <Center>
+                <BaseButton big>Find Out More</BaseButton>
+            </Center>
+        </Stack>
+    </HeroImage>
 
     <Section>
         <Container>
