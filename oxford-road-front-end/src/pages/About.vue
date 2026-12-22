@@ -6,6 +6,7 @@ import Stack from "../components/layout/Stack.vue";
 import Center from "../components/layout/Center.vue";
 import Section from "../components/foundation/Section.vue";
 import Container from "../components/foundation/Container.vue";
+import Row from "../components/layout/Row.vue";
 </script>
 
 <template>
@@ -104,4 +105,27 @@ import Container from "../components/foundation/Container.vue";
             </Stack>
         </SplitLayout>
     </SplitGrid>
+
+    <Section class="bg-primary-subtle">
+        <Container>
+            <Stack>
+                <h2 class="h2">Why Not Pay Us A Visit?</h2>
+
+                <p class="lead">
+                    Oxford Road Coffee Co opened in 2022 with a relatively
+                    simple idea: to create a welcoming independent coffee shop
+                    where people could enjoy properly made coffee, freshly baked
+                    goods and a little time away from the demands of everyday
+                    life.
+                </p>
+
+                <Center>
+                    <Row class="gap-[1rem]">
+                        <BaseButton>Browse Menu</BaseButton>
+                        <BaseButton>Find Us</BaseButton>
+                    </Row>
+                </Center>
+            </Stack>
+        </Container>
+    </Section>
 </template>

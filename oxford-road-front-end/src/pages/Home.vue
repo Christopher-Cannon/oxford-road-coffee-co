@@ -52,7 +52,7 @@ const galleryImages = [
 <template>
     <HeroImage>
         <Stack>
-            <h1 class="h1 title">Change Is Coming</h1>
+            <h1 class="h1">Change Is Coming</h1>
 
             <p class="lead">It should be here any moment.</p>
 

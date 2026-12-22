@@ -3,7 +3,6 @@
  * A standard hero with image background and content placed in the centre.
  */
 
-import BaseButton from "../action/BaseButton.vue";
 import Container from "../foundation/Container.vue";
 </script>
 
