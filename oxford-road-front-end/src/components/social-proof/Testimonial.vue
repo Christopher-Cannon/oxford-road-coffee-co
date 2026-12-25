@@ -28,7 +28,7 @@ const props = defineProps({
 </script>
 
 <template>
-    <BaseCard class="testimonial" variant="secondary">
+    <BaseCard class="testimonial">
         <div class="testimonial-content padded">
             <div class="star-container">
                 <img
@@ -46,7 +46,10 @@ const props = defineProps({
 
             <footer class="testimonial-footer">
                 <span class="name"> &mdash; {{ props.name }} </span>
-                <span v-if="props.jobTitle" class="job-title">
+                <span
+                    v-if="props.jobTitle"
+                    class="job-title"
+                >
                     {{ props.jobTitle }}
                 </span>
             </footer>

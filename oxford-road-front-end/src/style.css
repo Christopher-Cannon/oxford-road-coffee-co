@@ -37,6 +37,11 @@ button {
     font-size: var(--text-body-sm);
 }
 
+input,
+textarea {
+    background-color: var(--color-background);
+}
+
 button {
     cursor: pointer;
 }
@@ -124,7 +129,6 @@ img {
 
 .form-input,
 .textarea {
-    background-color: var(--color-background);
     border: var(--width-normal) solid var(--color-primary);
     border-radius: var(--radius-md);
     display: block;

@@ -98,7 +98,7 @@ const galleryImages = [
             <SectionHeading invert>We Can Guide You</SectionHeading>
 
             <Row class="gap-[1rem]">
-                <TextCard>
+                <TextCard noShadow>
                     <Stack>
                         <h3 class="h4">Start Here</h3>
 
@@ -109,11 +109,11 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton variant="light"> See More </BaseButton>
+                            <BaseButton> See More </BaseButton>
                         </Center>
                     </Stack>
                 </TextCard>
-                <TextCard>
+                <TextCard noShadow>
                     <Stack>
                         <h3 class="h4">Now Go Here</h3>
 
@@ -124,11 +124,11 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton variant="light"> See More </BaseButton>
+                            <BaseButton> See More </BaseButton>
                         </Center>
                     </Stack>
                 </TextCard>
-                <TextCard>
+                <TextCard noShadow>
                     <Stack>
                         <h3 class="h4">Go Somewhere Else</h3>
 
@@ -139,7 +139,7 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton variant="light"> See More </BaseButton>
+                            <BaseButton> See More </BaseButton>
                         </Center>
                     </Stack>
                 </TextCard>
@@ -197,9 +197,9 @@ const galleryImages = [
         </Container>
     </Section>
 
-    <Section>
+    <Section invert>
         <Container>
-            <SectionHeading>Single Page Carousel</SectionHeading>
+            <SectionHeading invert>Single Page Carousel</SectionHeading>
 
             <SinglePageCarousel>
                 <Surface sunken>
@@ -257,7 +257,7 @@ const galleryImages = [
         </Container>
     </Section>
 
-    <Section class="bg-primary-subtle">
+    <Section>
         <Container>
             <SectionHeading>Auto Grid</SectionHeading>
 
@@ -342,7 +342,7 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton variant="light"> See More </BaseButton>
+                            <BaseButton> See More </BaseButton>
                         </Center>
                     </Stack>
                 </ImageCard>
@@ -357,7 +357,7 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton variant="light"> See More </BaseButton>
+                            <BaseButton> See More </BaseButton>
                         </Center>
                     </Stack>
                 </ImageCard>
