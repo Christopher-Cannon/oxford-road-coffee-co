@@ -8,6 +8,7 @@ import BaseButton from "../components/action/BaseButton.vue";
 import BaseForm from "../components/action/BaseForm.vue";
 import SplitLayout from "../components/marketing/SplitLayout.vue";
 import SplitGrid from "../components/marketing/SplitGrid.vue";
+import BaseCard from "../components/surface/BaseCard.vue";
 import TextCard from "../components/surface/TextCard.vue";
 import ImageCard from "../components/surface/ImageCard.vue";
 import Row from "../components/layout/Row.vue";
@@ -101,55 +102,74 @@ const galleryImages = [
 
     <Section invert>
         <Container>
-            <SectionHeading invert>We Can Guide You</SectionHeading>
+            <Stack>
+                <h2 class="h2 text-center text-invert">
+                    Something Good Is Brewing
+                </h2>
 
-            <Row class="gap-[1rem]">
-                <TextCard noShadow>
-                    <Stack>
-                        <h3 class="h4">Start Here</h3>
+                <p class="text-center text-invert">
+                    From our carefully prepared coffees to the freshly baked
+                    treats behind the counter, there's always something worth
+                    stopping for.
+                </p>
+            </Stack>
 
-                        <p class="flex-1">
-                            Lorem ipsum, dolor sit amet consectetur adipisicing
-                            elit. Culpa quidem minus, assumenda tenetur dolor
-                            recusandae.
-                        </p>
+            <Row class="gap-[1rem] my-[2rem]">
+                <BaseCard
+                    style="border-width: 0"
+                    noShadow
+                >
+                    <img
+                        src="/images/coffee-cup-print.jpg"
+                        alt="A takeaway coffee cup."
+                        class="product-card-image"
+                    />
 
-                        <Center>
-                            <BaseButton> See More </BaseButton>
-                        </Center>
-                    </Stack>
-                </TextCard>
-                <TextCard noShadow>
-                    <Stack>
-                        <h3 class="h4">Now Go Here</h3>
+                    <Row class="p-[1rem] max-md:text-center">
+                        <span class="product-card-title">Flat White</span>
 
-                        <p class="flex-1">
-                            Lorem ipsum dolor sit amet, consectetur adipisicing
-                            elit. Aliquid sed quia ad deserunt provident qui
-                            illo.
-                        </p>
+                        <span>£3.49</span>
+                    </Row>
+                </BaseCard>
+                <BaseCard
+                    style="border-width: 0"
+                    noShadow
+                >
+                    <img
+                        src="/images/coffee-cup-print.jpg"
+                        alt="A takeaway coffee cup."
+                        class="product-card-image"
+                    />
 
-                        <Center>
-                            <BaseButton> See More </BaseButton>
-                        </Center>
-                    </Stack>
-                </TextCard>
-                <TextCard noShadow>
-                    <Stack>
-                        <h3 class="h4">Go Somewhere Else</h3>
+                    <Row class="p-[1rem] max-md:text-center">
+                        <span class="product-card-title">Matcha Latte</span>
 
-                        <p class="flex-1">
-                            Lorem ipsum, dolor sit amet consectetur adipisicing
-                            elit. Quod aperiam commodi eveniet, necessitatibus
-                            voluptate excepturi?
-                        </p>
+                        <span>£3.99</span>
+                    </Row>
+                </BaseCard>
+                <BaseCard
+                    style="border-width: 0"
+                    noShadow
+                >
+                    <img
+                        src="/images/coffee-cup-print.jpg"
+                        alt="A takeaway coffee cup."
+                        class="product-card-image"
+                    />
 
-                        <Center>
-                            <BaseButton> See More </BaseButton>
-                        </Center>
-                    </Stack>
-                </TextCard>
+                    <Row class="p-[1rem] max-md:text-center">
+                        <span class="product-card-title"
+                            >Chocolate Fudge Cake
+                        </span>
+
+                        <span>£3.65</span>
+                    </Row>
+                </BaseCard>
             </Row>
+
+            <Center>
+                <BaseButton href="#">See Full Menu</BaseButton>
+            </Center>
         </Container>
     </Section>
 
@@ -555,5 +575,15 @@ const galleryImages = [
         max-height: 800px;
         width: 55%;
     }
+}
+
+.product-card-image {
+    border-top-left-radius: var(--radius-md);
+    border-top-right-radius: var(--radius-md);
+    height: 250px;
+}
+
+.product-card-title {
+    font-weight: var(--font-weight-bold);
 }
 </style>

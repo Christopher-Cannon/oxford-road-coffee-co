@@ -103,6 +103,10 @@ img {
     width: 100%;
 }
 
+.text-invert {
+    color: var(--color-text-inverse);
+}
+
 .bg-primary-dark {
     background-color: var(--color-primary-dark);
 }
