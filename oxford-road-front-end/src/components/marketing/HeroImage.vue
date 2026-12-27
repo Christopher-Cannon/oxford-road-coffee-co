@@ -4,10 +4,23 @@
  */
 
 import Container from "../foundation/Container.vue";
+
+const props = defineProps({
+    src: {
+        type: String,
+        required: true,
+    },
+    alt: {
+        type: String,
+    },
+});
 </script>
 
 <template>
-    <div class="hero-container">
+    <div
+        class="hero-container"
+        :style="`background-image: url(` + props.src + `)`"
+    >
         <div class="overlay"></div>
 
         <Container class="content">
@@ -18,9 +31,9 @@ import Container from "../foundation/Container.vue";
 
 <style scoped>
 .hero-container {
-    background-image: url(/images/sea.avif);
     background-position: center;
     background-size: cover;
+    background-attachment: fixed;
     display: flex;
     align-items: center;
     max-height: 100vh;
@@ -30,7 +43,7 @@ import Container from "../foundation/Container.vue";
 }
 
 .overlay {
-    background-color: var(--color-surface-overlay);
+    background-color: var(--color-overlay);
     position: absolute;
     top: 0;
     left: 0;

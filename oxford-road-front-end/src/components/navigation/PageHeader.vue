@@ -70,6 +70,11 @@ watch(
 <style scoped>
 .page-header {
     background-color: var(--color-background);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: var(--z-sticky);
 }
 
 .page-header-contents,

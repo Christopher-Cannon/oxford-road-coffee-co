@@ -50,14 +50,21 @@ const galleryImages = [
 </script>
 
 <template>
-    <HeroImage>
-        <Stack>
-            <h1 class="h1">Change Is Coming</h1>
+    <HeroImage src="/images/coffee-shop-window-row.jpg">
+        <Stack class="mt-[10rem]">
+            <h1 class="h1">A Haven For Bookworms</h1>
 
-            <p class="lead">It should be here any moment.</p>
+            <p class="lead">
+                Independent coffee shop and unofficial reading room. Serving
+                speciality coffee, fresh bakes and good reasons to stay a little
+                longer.
+            </p>
 
             <Center>
-                <BaseButton big>Find Out More</BaseButton>
+                <Row class="gap-[1rem] items-center">
+                    <BaseButton big>Find Out More</BaseButton>
+                    <BaseButton big>Read The Menu</BaseButton>
+                </Row>
             </Center>
         </Stack>
     </HeroImage>
