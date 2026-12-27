@@ -21,6 +21,7 @@ import FullScreenImageGallery from "../components/media/FullScreenImageGallery.v
 import AutoGrid from "../components/layout/AutoGrid.vue";
 import SinglePageCarousel from "../components/media/SinglePageCarousel.vue";
 import Surface from "../components/surface/Surface.vue";
+import TextOverImage from "../components/marketing/TextOverImage.vue";
 
 const galleryImages = [
     {
@@ -71,33 +72,22 @@ const galleryImages = [
     </HeroImage>
 
     <Section class="bg-primary-subtle">
-        <Container class="feature-image-container">
-            <TextCard
-                class="feature-image-card"
-                noShadow
-            >
-                <h2 class="h2 feature-image-heading">Our Philosophy</h2>
+        <TextOverImage
+            heading="Our Philosophy"
+            src="/images/coffee-book-table-overhead.jpg"
+            alt="A book and a coffee cup on a table."
+        >
+            <p class="lead">
+                We believe that a good coffee shop should offer more than a good
+                cup of coffee.
+            </p>
 
-                <Stack>
-                    <p class="lead">
-                        We believe that a good coffee shop should offer more
-                        than a good cup of coffee.
-                    </p>
-
-                    <p class="lead">
-                        It should be somewhere you can meet a friend, finish an
-                        assignment, discover a new author, enjoy a pastry or
-                        simply sit quietly without feeling rushed.
-                    </p>
-                </Stack>
-            </TextCard>
-
-            <img
-                src="/images/coffee-book-table-overhead.jpg"
-                alt="A book and coffee cup on a table."
-                class="feature-image"
-            />
-        </Container>
+            <p class="lead">
+                It should be somewhere you can meet a friend, finish an
+                assignment, discover a new author, enjoy a pastry or simply sit
+                quietly without feeling rushed.
+            </p>
+        </TextOverImage>
     </Section>
 
     <Section invert>
@@ -539,44 +529,6 @@ const galleryImages = [
 </template>
 
 <style scoped>
-.feature-image-heading {
-    margin-bottom: 1rem;
-}
-
-.feature-image {
-    border-radius: var(--radius-md);
-    margin-top: 1rem;
-    max-height: 500px;
-}
-
-@media (min-width: 56rem) {
-    .feature-image-container {
-        display: flex;
-        justify-content: flex-end;
-        position: relative;
-    }
-
-    .feature-image-heading {
-        position: absolute;
-        top: -4rem;
-        left: 0;
-        margin-bottom: unset;
-    }
-
-    .feature-image-card {
-        position: absolute;
-        left: 1rem;
-        bottom: 6rem;
-        width: 80%;
-    }
-
-    .feature-image {
-        margin-top: 0;
-        max-height: 800px;
-        width: 55%;
-    }
-}
-
 .product-card-image {
     border-top-left-radius: var(--radius-md);
     border-top-right-radius: var(--radius-md);
