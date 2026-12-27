@@ -115,7 +115,7 @@ const galleryImages = [
                         class="product-card-image"
                     />
 
-                    <Row class="p-[1rem] max-md:text-center">
+                    <Row class="px-[1rem] py-[0.5rem] text-center">
                         <span class="product-card-title">Flat White</span>
 
                         <span>£3.49</span>
@@ -131,7 +131,7 @@ const galleryImages = [
                         class="product-card-image"
                     />
 
-                    <Row class="p-[1rem] max-md:text-center">
+                    <Row class="px-[1rem] py-[0.5rem] text-center">
                         <span class="product-card-title">Matcha Latte</span>
 
                         <span>£3.99</span>
@@ -147,7 +147,7 @@ const galleryImages = [
                         class="product-card-image"
                     />
 
-                    <Row class="p-[1rem] max-md:text-center">
+                    <Row class="px-[1rem] py-[0.5rem] text-center">
                         <span class="product-card-title"
                             >Chocolate Fudge Cake
                         </span>
@@ -167,46 +167,36 @@ const galleryImages = [
         <Container>
             <Row class="gap-[2rem]">
                 <Stack class="flex-1">
-                    <h2 class="h2">What About This?</h2>
+                    <h2 class="h2">Community</h2>
 
                     <p>
-                        Lorem, ipsum dolor sit amet consectetur adipisicing
-                        elit. Tempora at ipsam perspiciatis?
+                        There's always something happening. From monthly book
+                        clubs to creative workshops and poetry evenings, we're
+                        proud to be a place where people can come together.
                     </p>
 
                     <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Whether you're a regular or visiting for the first time,
+                        you're always welcome.
                     </p>
 
                     <Center mobileOnly>
-                        <BaseButton>Find Out More</BaseButton>
+                        <BaseButton>See What's On</BaseButton>
                     </Center>
                 </Stack>
 
                 <CardGrid class="mt-[4rem] md:my-0 flex-1">
                     <TextCard>
-                        <p class="lead">
-                            Lorem ipsum dolor, sit amet consectetur adipisicing
-                            elit. Laboriosam ipsa beatae.
-                        </p>
+                        <p class="lead">Book club</p>
                     </TextCard>
                     <TextCard>
-                        <p class="lead">
-                            Lorem ipsum dolor sit amet consectetur adipisicing
-                            elit. Perferendis.
-                        </p>
+                        <p class="lead">Creative workshops</p>
                     </TextCard>
                     <TextCard>
-                        <p class="lead">
-                            Lorem ipsum dolor sit, amet elit. Eveniet quo minima
-                            incidunt.
-                        </p>
+                        <p class="lead">Poetry evenings</p>
                     </TextCard>
                     <TextCard>
-                        <p class="lead">
-                            Lorem ipsum dolor sit amet consectetur adipisicing
-                            elit.
-                        </p>
+                        <p class="lead">Live music</p>
                     </TextCard>
                 </CardGrid>
             </Row>
