@@ -10,9 +10,6 @@ const props = defineProps({
         type: String,
         required: true,
     },
-    alt: {
-        type: String,
-    },
 });
 </script>
 

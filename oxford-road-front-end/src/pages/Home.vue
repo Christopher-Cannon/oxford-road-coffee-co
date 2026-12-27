@@ -69,34 +69,33 @@ const galleryImages = [
         </Stack>
     </HeroImage>
 
-    <Section>
-        <Container>
-            <Stack>
-                <h2 class="h2">A New Kind Of Agency</h2>
+    <Section class="bg-primary-subtle">
+        <Container class="feature-image-container">
+            <TextCard
+                class="feature-image-card"
+                noShadow
+            >
+                <h2 class="h2 feature-image-heading">Our Philosophy</h2>
 
-                <p class="lead">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut
-                    maxime incidunt tenetur
-                    <TextLink href="/">laboriosam harum architecto</TextLink>
-                    consequatur ea quo delectus accusamus, facere commodi
-                    suscipit dicta impedit nam.
-                </p>
+                <Stack>
+                    <p class="lead">
+                        We believe that a good coffee shop should offer more
+                        than a good cup of coffee.
+                    </p>
 
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Expedita, pariatur. Eveniet et voluptate earum cum eaque
-                    nobis eos esse laudantium modi veniam.
-                </p>
+                    <p class="lead">
+                        It should be somewhere you can meet a friend, finish an
+                        assignment, discover a new author, enjoy a pastry or
+                        simply sit quietly without feeling rushed.
+                    </p>
+                </Stack>
+            </TextCard>
 
-                <p>
-                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ad
-                    dolor quo fuga eius ea.
-                </p>
-
-                <Center>
-                    <BaseButton>Find Out More</BaseButton>
-                </Center>
-            </Stack>
+            <img
+                src="/images/coffee-book-table-overhead.jpg"
+                alt="A book and coffee cup on a table."
+                class="feature-image"
+            />
         </Container>
     </Section>
 
@@ -518,3 +517,43 @@ const galleryImages = [
         </Container>
     </Section>
 </template>
+
+<style scoped>
+.feature-image-heading {
+    margin-bottom: 1rem;
+}
+
+.feature-image {
+    border-radius: var(--radius-md);
+    margin-top: 1rem;
+    max-height: 500px;
+}
+
+@media (min-width: 56rem) {
+    .feature-image-container {
+        display: flex;
+        justify-content: flex-end;
+        position: relative;
+    }
+
+    .feature-image-heading {
+        position: absolute;
+        top: -4rem;
+        left: 0;
+        margin-bottom: unset;
+    }
+
+    .feature-image-card {
+        position: absolute;
+        left: 1rem;
+        bottom: 6rem;
+        width: 80%;
+    }
+
+    .feature-image {
+        margin-top: 0;
+        max-height: 800px;
+        width: 55%;
+    }
+}
+</style>
