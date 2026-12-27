@@ -507,8 +507,9 @@ const galleryImages = [
                 </h2>
 
                 <p class="lead text-invert text-center">
-                    We're open all week from early morning to evening. We'd love
-                    to see you around.
+                    We're open all week from early morning to evening, so join
+                    us for good coffee, something sweet and a little time to
+                    yourself. What are you waiting for?
                 </p>
 
                 <Center>
