@@ -354,6 +354,21 @@ const galleryImages = [
                 </ImageCard>
                 <ImageCard url="/images/mountain-card.avif">
                     <Stack>
+                        <h3 class="h3">Start Here</h3>
+
+                        <p class="flex-1">
+                            Lorem ipsum, dolor sit amet consectetur adipisicing
+                            elit. Culpa quidem minus, assumenda tenetur dolor
+                            recusandae.
+                        </p>
+
+                        <Center>
+                            <BaseButton> See More </BaseButton>
+                        </Center>
+                    </Stack>
+                </ImageCard>
+                <ImageCard url="/images/mountain-card.avif">
+                    <Stack>
                         <h3 class="h3">Now Go Here</h3>
 
                         <p class="flex-1">
@@ -481,6 +496,27 @@ const galleryImages = [
                     This one is the other way around.
                 </OverUnder>
             </Row>
+        </Container>
+    </Section>
+
+    <Section class="bg-primary-dark">
+        <Container>
+            <Stack>
+                <h2 class="h2 text-invert text-center">
+                    Why Not Pay Us A Visit?
+                </h2>
+
+                <p class="lead text-invert text-center">
+                    We're open all week from early morning to evening. We'd love
+                    to see you around.
+                </p>
+
+                <Center>
+                    <Row class="gap-[1rem]">
+                        <BaseButton>Find Us</BaseButton>
+                    </Row>
+                </Center>
+            </Stack>
         </Container>
     </Section>
 
