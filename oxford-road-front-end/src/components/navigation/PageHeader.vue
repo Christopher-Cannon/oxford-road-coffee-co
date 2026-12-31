@@ -70,7 +70,7 @@ watch(
 <style scoped>
 .page-header {
     background-color: var(--color-background);
-    position: absolute;
+    position: relative;
     top: 0;
     left: 0;
     width: 100%;

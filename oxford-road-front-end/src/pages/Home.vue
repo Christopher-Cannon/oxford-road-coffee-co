@@ -53,7 +53,7 @@ const galleryImages = [
 
 <template>
     <HeroImage src="/images/coffee-shop-window-row.jpg">
-        <Stack class="mt-[10rem]">
+        <Stack>
             <h1 class="h1">A Haven For Bookworms</h1>
 
             <p class="lead">

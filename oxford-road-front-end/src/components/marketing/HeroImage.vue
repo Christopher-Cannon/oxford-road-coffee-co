@@ -33,9 +33,10 @@ const props = defineProps({
     background-attachment: fixed;
     display: flex;
     align-items: center;
-    max-height: 100vh;
-    min-height: 100vh;
+    max-height: 85vh;
+    min-height: 85vh;
     position: relative;
+    top: 0;
     width: 100%;
 }
 
