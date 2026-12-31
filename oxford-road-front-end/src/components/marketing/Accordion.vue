@@ -36,7 +36,7 @@ const expand = (id) => {
             </div>
 
             <div class="answer">
-                <p class="lead">{{ item.answer }}</p>
+                <p>{{ item.answer }}</p>
             </div>
         </div>
     </div>

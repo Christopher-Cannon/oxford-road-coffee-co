@@ -11,11 +11,16 @@
     --color-surface-muted: var(--color-emerald-300);
     --color-surface-muted-border: var(--color-emerald-400);
     --color-overlay: rgb(from var(--color-gray-900) r g b / var(--opacity-50));
+    --color-overlay-inverse: rgb(
+        from var(--color-gray-50) r g b / var(--opacity-50)
+    );
 
     /* Brand and interactive colours */
     --color-primary: var(--color-emerald-400);
     --color-primary-dark: var(--color-emerald-900);
-    --color-primary-muted: rgb(from var(--color-emerald-200) r g b / var(--opacity-50));
+    --color-primary-muted: rgb(
+        from var(--color-emerald-200) r g b / var(--opacity-50)
+    );
     --color-primary-hover: var(--color-emerald-500);
     --color-primary-active: var(--color-emerald-500);
     --color-primary-border: var(--color-emerald-600);
@@ -24,11 +29,15 @@
     --color-primary-border-focus: var(--color-brown);
     --color-primary-subtle: var(--color-emerald-100);
     --color-primary-disabled: var(--color-emerald-200);
-    --color-primary-overlay: rgb(from var(--color-emerald-900) r g b / var(--opacity-50));
+    --color-primary-overlay: rgb(
+        from var(--color-emerald-900) r g b / var(--opacity-50)
+    );
 
     --color-secondary: var(--color-amber-900);
     --color-secondary-dark: var(--color-amber-950);
-    --color-secondary-muted: rgb(from var(--color-amber-200) r g b / var(--opacity-50));
+    --color-secondary-muted: rgb(
+        from var(--color-amber-200) r g b / var(--opacity-50)
+    );
     --color-secondary-hover: var(--color-amber-800);
     --color-secondary-active: var(--color-amber-800);
     --color-secondary-border: var(--color-amber-950);
@@ -37,11 +46,15 @@
     --color-secondary-border-focus: var(--color-amber-950);
     --color-secondary-subtle: var(--color-amber-100);
     --color-secondary-disabled: var(--color-amber-200);
-    --color-secondary-overlay: rgb(from var(--color-amber-950) r g b / var(--opacity-50));
+    --color-secondary-overlay: rgb(
+        from var(--color-amber-950) r g b / var(--opacity-50)
+    );
 
     --color-accent: var(--color-rose-400);
     --color-accent-dark: var(--color-rose-900);
-    --color-accent-muted: rgb(from var(--color-rose-200) r g b / var(--opacity-50));
+    --color-accent-muted: rgb(
+        from var(--color-rose-200) r g b / var(--opacity-50)
+    );
     --color-accent-hover: var(--color-rose-500);
     --color-accent-active: var(--color-rose-500);
     --color-accent-border: var(--color-rose-600);
