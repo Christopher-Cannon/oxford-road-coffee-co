@@ -107,6 +107,10 @@ img {
     color: var(--color-text-inverse);
 }
 
+.bg-primary {
+    background-color: var(--color-primary);
+}
+
 .bg-primary-dark {
     background-color: var(--color-primary-dark);
 }
@@ -115,12 +119,20 @@ img {
     background-color: var(--color-primary-subtle);
 }
 
+.bg-secondary {
+    background-color: var(--color-secondary);
+}
+
 .bg-secondary-dark {
     background-color: var(--color-secondary-dark);
 }
 
 .bg-secondary-subtle {
     background-color: var(--color-secondary-subtle);
+}
+
+.bg-accent {
+    background-color: var(--color-accent);
 }
 
 .bg-accent-dark {

@@ -203,143 +203,30 @@ const galleryImages = [
         </Container>
     </Section>
 
-    <Section invert>
+    <Section class="bg-primary">
         <Container>
-            <SectionHeading invert>Single Page Carousel</SectionHeading>
+            <h2 class="h2 mb-[2rem]">There's Always Something Happening</h2>
 
-            <SinglePageCarousel>
-                <Surface sunken>
+            <Stack>
+                <p>
+                    There's always something happening. From monthly book clubs
+                    to creative workshops and poetry evenings, we're proud to be
+                    a place where people can come together.
+                </p>
+
+                <p>
+                    Whether you're a regular or visiting for the first time,
+                    you're always welcome.
+                </p>
+            </Stack>
+
+            <Row class="gap-[1rem] my-[2rem]">
+                <ImageCard
+                    style="border: 0"
+                    url="/images/mountain-card.avif"
+                >
                     <Stack>
-                        <h3 class="h3">Item 1</h3>
-
-                        <p>
-                            Lorem ipsum dolor sit amet consectetur adipisicing
-                            elit. Amet omnis tenetur, blanditiis, eum dolorem
-                            ipsa, repudiandae dolore voluptatum laudantium quod
-                            rem.
-                        </p>
-                    </Stack>
-                </Surface>
-
-                <Surface>
-                    <Stack>
-                        <h3 class="h3">Item 2</h3>
-
-                        <p>
-                            Lorem ipsum dolor sit amet consectetur adipisicing
-                            elit. Amet omnis tenetur, blanditiis, eum dolorem
-                            ipsa, repudiandae dolore voluptatum laudantium quod
-                            rem.
-                        </p>
-                    </Stack>
-                </Surface>
-
-                <Surface sunken>
-                    <Stack>
-                        <h3 class="h3">Item 3</h3>
-
-                        <p>
-                            Lorem ipsum dolor sit amet consectetur adipisicing
-                            elit. Amet omnis tenetur, blanditiis, eum dolorem
-                            ipsa, repudiandae dolore voluptatum laudantium quod
-                            rem.
-                        </p>
-                    </Stack>
-                </Surface>
-
-                <Surface>
-                    <Stack>
-                        <h3 class="h3">Item 4</h3>
-
-                        <p>
-                            Lorem ipsum dolor sit amet consectetur adipisicing
-                            elit. Amet omnis tenetur, blanditiis, eum dolorem
-                            ipsa, repudiandae dolore voluptatum laudantium quod
-                            rem.
-                        </p>
-                    </Stack>
-                </Surface>
-            </SinglePageCarousel>
-        </Container>
-    </Section>
-
-    <Section>
-        <Container>
-            <SectionHeading>Auto Grid</SectionHeading>
-
-            <AutoGrid minWidth="15">
-                <TextCard>
-                    <p>
-                        Lorem ipsum dolor, sit amet consectetur adipisicing
-                        elit. Laboriosam ipsa beatae.
-                    </p>
-                </TextCard>
-                <TextCard>
-                    <p>
-                        Lorem ipsum dolor, sit amet consectetur adipisicing
-                        elit. Laboriosam ipsa beatae.
-                    </p>
-                </TextCard>
-                <TextCard>
-                    <p>
-                        Lorem ipsum dolor, sit amet consectetur adipisicing
-                        elit. Laboriosam ipsa beatae.
-                    </p>
-                </TextCard>
-                <TextCard>
-                    <p>
-                        Lorem ipsum dolor, sit amet consectetur adipisicing
-                        elit. Laboriosam ipsa beatae.
-                    </p>
-                </TextCard>
-                <TextCard>
-                    <p>
-                        Lorem ipsum dolor, sit amet consectetur adipisicing
-                        elit. Laboriosam ipsa beatae.
-                    </p>
-                </TextCard>
-                <TextCard>
-                    <p>
-                        Lorem ipsum dolor, sit amet consectetur adipisicing
-                        elit. Laboriosam ipsa beatae.
-                    </p>
-                </TextCard>
-                <TextCard>
-                    <p>
-                        Lorem ipsum dolor, sit amet consectetur adipisicing
-                        elit. Laboriosam ipsa beatae.
-                    </p>
-                </TextCard>
-                <TextCard>
-                    <p>
-                        Lorem ipsum dolor, sit amet consectetur adipisicing
-                        elit. Laboriosam ipsa beatae.
-                    </p>
-                </TextCard>
-                <TextCard>
-                    <p>
-                        Lorem ipsum dolor, sit amet consectetur adipisicing
-                        elit. Laboriosam ipsa beatae.
-                    </p>
-                </TextCard>
-                <TextCard>
-                    <p>
-                        Lorem ipsum dolor, sit amet consectetur adipisicing
-                        elit. Laboriosam ipsa beatae.
-                    </p>
-                </TextCard>
-            </AutoGrid>
-        </Container>
-    </Section>
-
-    <Section>
-        <Container>
-            <SectionHeading>Here's Something New</SectionHeading>
-
-            <Row class="gap-[1rem]">
-                <ImageCard url="/images/mountain-card.avif">
-                    <Stack>
-                        <h3 class="h3">Start Here</h3>
+                        <h3 class="h3">Event A</h3>
 
                         <p class="flex-1">
                             Lorem ipsum, dolor sit amet consectetur adipisicing
@@ -348,13 +235,16 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton> See More </BaseButton>
+                            <BaseButton>Read More</BaseButton>
                         </Center>
                     </Stack>
                 </ImageCard>
-                <ImageCard url="/images/mountain-card.avif">
+                <ImageCard
+                    style="border: 0"
+                    url="/images/mountain-card.avif"
+                >
                     <Stack>
-                        <h3 class="h3">Start Here</h3>
+                        <h3 class="h3">Event B</h3>
 
                         <p class="flex-1">
                             Lorem ipsum, dolor sit amet consectetur adipisicing
@@ -363,13 +253,16 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton> See More </BaseButton>
+                            <BaseButton>Read More</BaseButton>
                         </Center>
                     </Stack>
                 </ImageCard>
-                <ImageCard url="/images/mountain-card.avif">
+                <ImageCard
+                    style="border: 0"
+                    url="/images/mountain-card.avif"
+                >
                     <Stack>
-                        <h3 class="h3">Now Go Here</h3>
+                        <h3 class="h3">Event C</h3>
 
                         <p class="flex-1">
                             Lorem ipsum dolor sit amet, consectetur adipisicing
@@ -378,90 +271,36 @@ const galleryImages = [
                         </p>
 
                         <Center>
-                            <BaseButton> See More </BaseButton>
+                            <BaseButton>Read More</BaseButton>
                         </Center>
                     </Stack>
                 </ImageCard>
             </Row>
+
+            <Center>
+                <BaseButton
+                    variant="light"
+                    big
+                    >See All Events</BaseButton
+                >
+            </Center>
         </Container>
     </Section>
 
-    <SplitGrid>
-        <SplitLayout
-            src="/images/mountain.avif"
-            alt="A mountain peak at dawn."
-        >
-            <Stack>
-                <h2 class="h2">A New Kind Of Agency</h2>
-
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut
-                    maxime incidunt delectus accusamus. Dolor quo fuga eius ea.
-                </p>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Omnis ipsam sed molestiae, praesentium veritatis officia.
-                </p>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Quisquam.
-                </p>
-
-                <Center>
-                    <BaseButton> See More </BaseButton>
-                </Center>
-            </Stack>
-        </SplitLayout>
-
-        <SplitLayout
-            src="/images/mountain.avif"
-            alt="A mountain peak at dawn."
-            invert
-        >
-            <Stack>
-                <h2 class="h2">A New Kind Of Agency</h2>
-
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut
-                    maxime. Dolor sit, ad dolor.
-                </p>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Quis architecto reprehenderit consequatur nihil consequuntur
-                    quaerat sapiente? Voluptates?
-                </p>
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
-
-                <Center>
-                    <BaseButton> See More </BaseButton>
-                </Center>
-            </Stack>
-        </SplitLayout>
-    </SplitGrid>
-
     <Section>
         <Container>
-            <SectionHeading>Take It From Our Clients</SectionHeading>
+            <SectionHeading>Take It From Our Customers</SectionHeading>
 
             <Row class="gap-[1rem]">
-                <Testimonial
-                    name="John Smith"
-                    jobTitle="XYZ inc. CEO"
-                >
+                <Testimonial name="John Smith">
                     Lorem ipsum dolor sit amet consectetur adipisicing elit.
                     Error maiores consequuntur aut numquam!
                 </Testimonial>
-                <Testimonial
-                    name="Jane Doe"
-                    jobTitle="Company ABC Founder"
-                >
+                <Testimonial name="Jane Doe">
                     Lorem ipsum dolor sit amet, consectetur adipisicing elit.
                     Expedita a aut dolores voluptatibus eveniet qui et autem.
                 </Testimonial>
-                <Testimonial
-                    name="Abel Taylor"
-                    jobTitle="Freelancer"
-                >
+                <Testimonial name="Abel Taylor">
                     Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                     Quo maxime optio ipsam omnis nulla.
                 </Testimonial>
@@ -514,43 +353,12 @@ const galleryImages = [
 
                 <Center>
                     <Row class="gap-[1rem]">
-                        <BaseButton>Find Us</BaseButton>
+                        <BaseButton :link="{ href: `/contact` }">
+                            Find Us
+                        </BaseButton>
                     </Row>
                 </Center>
             </Stack>
-        </Container>
-    </Section>
-
-    <Section>
-        <Container>
-            <SectionHeading centred>Get In Touch</SectionHeading>
-
-            <BaseForm
-                name="contact-form"
-                action="http://localhost:5173"
-            >
-                <label for="fullname">Full Name</label>
-                <input
-                    type="text"
-                    name="fullname"
-                    class="form-input"
-                />
-
-                <label for="email">Email Address</label>
-                <input
-                    type="email"
-                    name="email"
-                    class="form-input"
-                />
-
-                <label for="message">Message</label>
-                <textarea
-                    name="message"
-                    class="textarea"
-                ></textarea>
-
-                <BaseButton>Submit</BaseButton>
-            </BaseForm>
         </Container>
     </Section>
 </template>

@@ -5,6 +5,9 @@ import Section from "../components/foundation/Section.vue";
 import Container from "../components/foundation/Container.vue";
 import Row from "../components/layout/Row.vue";
 import Accordion from "../components/marketing/Accordion.vue";
+import BaseButton from "../components/action/BaseButton.vue";
+import BaseForm from "../components/action/BaseForm.vue";
+import SectionHeading from "../components/content/SectionHeading.vue";
 import faqData from "../data/faqData.js";
 </script>
 
@@ -33,52 +36,89 @@ import faqData from "../data/faqData.js";
 
     <Section class="bg-primary-subtle">
         <Container>
-            <Row class="gap-[2rem]">
-                <Stack class="flex-[1]">
-                    <h3 class="h3">Our Address</h3>
+            <Row class="gap-[1rem]">
+                <Stack class="flex-1">
+                    <Stack>
+                        <h3 class="h3">Our Address</h3>
 
+                        <p>
+                            Oxford Road Coffee Co<br />
+                            Oxford Road<br />
+                            Manchester<br />
+                            M0 0AB<br />
+                            United Kingdom
+                        </p>
+                    </Stack>
+
+                    <Stack>
+                        <h3 class="h3">Opening Hours</h3>
+
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td><b>Monday - Friday</b></td>
+                                    <td>07:30 - 18:00</td>
+                                </tr>
+                            </tbody>
+                            <tbody>
+                                <tr>
+                                    <td><b>Saturday</b></td>
+                                    <td>09:00 - 18:00</td>
+                                </tr>
+                            </tbody>
+                            <tbody>
+                                <tr>
+                                    <td><b>Sunday</b></td>
+                                    <td>10:00 - 16:00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </Stack>
+
+                    <Stack>
+                        <h3 class="h3">Get In Touch</h3>
+
+                        <ul>
+                            <li><b>Email: </b>hello@oxfordroadcoffee.co.uk</li>
+                            <li><b>Phone: </b>0161 XXX XXXX</li>
+                            <li><b>Instagram: </b>@oxfordroadcoffeeco</li>
+                        </ul>
+                    </Stack>
+                </Stack>
+
+                <Stack class="flex-1">
+                    <h3 class="h3">Questions?</h3>
                     <p>
-                        Oxford Road Coffee Co<br />
-                        Oxford Road<br />
-                        Manchester<br />
-                        M0 0AB<br />
-                        United Kingdom
+                        Let us know with the form below and we'll get back to
+                        you as soon as we can.
                     </p>
-                </Stack>
 
-                <Stack class="flex-[1]">
-                    <h3 class="h3">Opening Hours</h3>
+                    <form
+                        name="contact-form"
+                        action="http://localhost:5173"
+                    >
+                        <label for="fullname">Full Name</label>
+                        <input
+                            type="text"
+                            name="fullname"
+                            class="form-input"
+                        />
 
-                    <table>
-                        <tbody>
-                            <tr>
-                                <td><b>Monday - Friday</b></td>
-                                <td>07:30 - 18:00</td>
-                            </tr>
-                        </tbody>
-                        <tbody>
-                            <tr>
-                                <td><b>Saturday</b></td>
-                                <td>09:00 - 18:00</td>
-                            </tr>
-                        </tbody>
-                        <tbody>
-                            <tr>
-                                <td><b>Sunday</b></td>
-                                <td>10:00 - 16:00</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </Stack>
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            name="email"
+                            class="form-input"
+                        />
 
-                <Stack class="flex-[1]">
-                    <h3 class="h3">Get In Touch</h3>
+                        <label for="message">Message</label>
+                        <textarea
+                            name="message"
+                            class="textarea"
+                        ></textarea>
 
-                    <ul>
-                        <li><b>Email: </b>hello@oxfordroadcoffee.co.uk</li>
-                        <li><b>Phone: </b>0161 XXX XXXX</li>
-                        <li><b>Instagram: </b>@oxfordroadcoffeeco</li>
-                    </ul>
+                        <BaseButton>Submit</BaseButton>
+                    </form>
                 </Stack>
             </Row>
         </Container>
