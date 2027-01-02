@@ -12,14 +12,8 @@ import Row from "../components/layout/Row.vue";
 <template>
     <Section invert>
         <Container>
-            <h1 class="h1 text-center text-white">Our Story</h1>
-        </Container>
-    </Section>
-
-    <Section class="bg-primary-subtle">
-        <Container>
-            <Stack>
-                <h2 class="h2">Where It All Began...</h2>
+            <Stack class="text-invert">
+                <h1 class="h2">Where It All Began...</h1>
 
                 <p class="lead">
                     Oxford Road Coffee Co opened in 2022 with a relatively
@@ -34,8 +28,8 @@ import Row from "../components/layout/Row.vue";
 
     <SplitGrid class="max-xs:mt-[4rem]">
         <SplitLayout
-            src="/images/mountain.avif"
-            alt="A mountain peak at dawn."
+            src="/images/oxford-road.avif"
+            alt="Oxford Road under a clear morning sky."
         >
             <Stack>
                 <p class="lead">
@@ -53,8 +47,8 @@ import Row from "../components/layout/Row.vue";
         </SplitLayout>
 
         <SplitLayout
-            src="/images/mountain.avif"
-            alt="A mountain peak at dawn."
+            src="/images/friends-at-coffee-shop.jpg"
+            alt="Several people at a table with books, coffee and a laptop."
             invert
         >
             <Stack>
@@ -72,8 +66,8 @@ import Row from "../components/layout/Row.vue";
             </Stack>
         </SplitLayout>
         <SplitLayout
-            src="/images/mountain.avif"
-            alt="A mountain peak at dawn."
+            src="/images/coffee-and-book.jpg"
+            alt="A person reading a book while holding a cup of coffee."
         >
             <Stack>
                 <p class="lead">
@@ -91,8 +85,8 @@ import Row from "../components/layout/Row.vue";
         </SplitLayout>
 
         <SplitLayout
-            src="/images/mountain.avif"
-            alt="A mountain peak at dawn."
+            src="/images/cafe-bookshelves-dense.jpg"
+            alt="Tables and chairs before rows of packed bookshelves."
             invert
         >
             <Stack>
@@ -106,23 +100,24 @@ import Row from "../components/layout/Row.vue";
         </SplitLayout>
     </SplitGrid>
 
-    <Section class="bg-primary-subtle">
+    <Section class="bg-primary-dark">
         <Container>
             <Stack>
-                <h2 class="h2">Why Not Pay Us A Visit?</h2>
+                <h2 class="h2 text-invert text-center">
+                    Why Not Pay Us A Visit?
+                </h2>
 
-                <p class="lead">
-                    Oxford Road Coffee Co opened in 2022 with a relatively
-                    simple idea: to create a welcoming independent coffee shop
-                    where people could enjoy properly made coffee, freshly baked
-                    goods and a little time away from the demands of everyday
-                    life.
+                <p class="lead text-invert text-center">
+                    We're open all week from early morning to evening, so join
+                    us for good coffee, something sweet and a little time to
+                    yourself. What are you waiting for?
                 </p>
 
                 <Center>
                     <Row class="gap-[1rem]">
-                        <BaseButton>Browse Menu</BaseButton>
-                        <BaseButton>Find Us</BaseButton>
+                        <BaseButton :link="{ href: `/contact` }">
+                            Find Us
+                        </BaseButton>
                     </Row>
                 </Center>
             </Stack>

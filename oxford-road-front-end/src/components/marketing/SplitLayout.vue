@@ -52,6 +52,12 @@ const props = defineProps({
     overflow: hidden;
 }
 
+@media (max-width: 39.97rem) {
+    .image img {
+        height: 30rem;
+    }
+}
+
 @media (min-width: 40rem) {
     .split-layout {
         flex-direction: row;
