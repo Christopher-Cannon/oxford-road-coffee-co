@@ -18,35 +18,33 @@ import SectionHeading from "../components/content/SectionHeading.vue";
 import Testimonial from "../components/social-proof/Testimonial.vue";
 import OverUnder from "../components/marketing/OverUnder.vue";
 import FullScreenImageGallery from "../components/media/FullScreenImageGallery.vue";
-import AutoGrid from "../components/layout/AutoGrid.vue";
-import SinglePageCarousel from "../components/media/SinglePageCarousel.vue";
-import Surface from "../components/surface/Surface.vue";
 import TextOverImage from "../components/marketing/TextOverImage.vue";
 
 const galleryImages = [
     {
         id: 0,
-        src: "/images/forest-1.avif",
-        title: "A Forest",
-        subtitle: "A place with a lot of trees.",
+        src: "/images/coffee-beans.jpg",
+        title: "Good Coffee",
+        subtitle:
+            "Carefully sourced beans, properly prepared and consistently served.",
     },
     {
         id: 1,
-        src: "/images/forest-2.avif",
-        title: "A Mountain",
-        subtitle: "I'm sure it's very cold up there.",
+        src: "/images/cakes-wide.jpg",
+        title: "Fresh Baking",
+        subtitle: "A rotating selection of pastries, cakes and sweet treats.",
     },
     {
         id: 2,
-        src: "/images/forest-3.avif",
-        title: "A River",
-        subtitle: "Flows from the mountains to the sea.",
+        src: "/images/passing-book.jpg",
+        title: "Warm Atmosphere",
+        subtitle: "Somewhere comfortable, for visits short and long.",
     },
     {
         id: 3,
-        src: "/images/forest-4.avif",
-        title: "A Plain",
-        subtitle: "Allows you to see for miles.",
+        src: "/images/packed-bookshelves.jpg",
+        title: "Creative Space",
+        subtitle: "Supporting local creatives and inspiring would-be writers.",
     },
 ];
 </script>
@@ -64,8 +62,16 @@ const galleryImages = [
 
             <Center>
                 <Row class="gap-[1rem] items-center">
-                    <BaseButton big>Find Out More</BaseButton>
-                    <BaseButton big>Read The Menu</BaseButton>
+                    <BaseButton
+                        :link="{ href: `/Contact` }"
+                        big
+                        >Find Out More</BaseButton
+                    >
+                    <BaseButton
+                        :link="{ href: `/Menu` }"
+                        big
+                        >Read The Menu</BaseButton
+                    >
                 </Row>
             </Center>
         </Stack>
@@ -73,22 +79,50 @@ const galleryImages = [
 
     <Section class="bg-primary-subtle">
         <TextOverImage
-            heading="Our Philosophy"
             src="/images/coffee-book-table-overhead.jpg"
             alt="A book and a coffee cup on a table."
         >
             <p class="lead">
-                We believe that a good coffee shop should offer more than a good
-                cup of coffee.
+                Oxford Road Coffee Co was founded in 2022 with the goal of
+                bringing people together under a warm roof.
             </p>
 
             <p class="lead">
+                We have since become a popular spot for reading, book sharing
+                and all kinds of literary events, inspiring creatives within the
+                city and beyond.
+            </p>
+
+            <p class="lead">
+                So, pull up a seat and make yourself comfortable. There's
+                something for everyone here.
+            </p>
+
+            <Center>
+                <BaseButton
+                    :link="{ href: `/About` }"
+                    big
+                >
+                    Read Our Story
+                </BaseButton>
+            </Center>
+        </TextOverImage>
+    </Section>
+
+    <FullScreenImageGallery :items="galleryImages">
+        <div class="text-shadow">
+            <h2 class="h2 text-white mb-[1rem]">
+                Not Your Average Coffee Shop
+            </h2>
+
+            <p class="lead text-white mb-[2rem]">
+                a good coffee shop should offer more than a good cup of coffee.
                 It should be somewhere you can meet a friend, finish an
                 assignment, discover a new author, enjoy a pastry or simply sit
                 quietly without feeling rushed.
             </p>
-        </TextOverImage>
-    </Section>
+        </div>
+    </FullScreenImageGallery>
 
     <Section invert>
         <Container>
@@ -307,14 +341,6 @@ const galleryImages = [
             </Row>
         </Container>
     </Section>
-
-    <FullScreenImageGallery :items="galleryImages">
-        <div class="text-shadow">
-            <h2 class="h2 text-white mb-[1rem]">Full Screen Image Gallery</h2>
-
-            <p class="lead text-white mb-[2rem]">Some kind of subtitle.</p>
-        </div>
-    </FullScreenImageGallery>
 
     <Section class="bg-primary-subtle">
         <Container>

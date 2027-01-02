@@ -118,7 +118,7 @@ onUnmounted(() => {
 }
 
 .gallery-overlay {
-    background-color: var(--color-overlay);
+    background-color: var(--color-overlay-dark);
     display: flex;
     flex-direction: column;
     justify-content: flex-end;

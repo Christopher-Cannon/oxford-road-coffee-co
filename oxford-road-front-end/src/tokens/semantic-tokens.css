@@ -10,7 +10,10 @@
     --color-surface-border: var(--color-emerald-200);
     --color-surface-muted: var(--color-emerald-300);
     --color-surface-muted-border: var(--color-emerald-400);
-    --color-overlay: rgb(from var(--color-gray-900) r g b / var(--opacity-50));
+    --color-overlay: rgb(from var(--color-gray-900) r g b / var(--opacity-40));
+    --color-overlay-dark: rgb(
+        from var(--color-gray-900) r g b / var(--opacity-60)
+    );
     --color-overlay-inverse: rgb(
         from var(--color-gray-50) r g b / var(--opacity-50)
     );
