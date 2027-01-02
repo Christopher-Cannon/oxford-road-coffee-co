@@ -79,7 +79,7 @@ classList += props.big ? ` big` : ``;
 
 .big {
     padding: 0.75rem 1.5rem;
-    font-size: var(--text-body-lg);
+    font-size: var(--text-body-md);
 }
 
 .primary {
